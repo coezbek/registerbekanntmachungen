@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-29",
+  "date_of_scrape": "2026-11-30T14:51:52.132Z",
+  "tool_version": "0.2.0",
+  "number_of_announcements": 1,
+  "announcements": [
+    {
+      "date": "2026-11-29",
+      "id": "185899",
+      "original_text": "Löschungsankündigung\nNordrhein-Westfalen Amtsgericht Dortmund HRB 31732\nXièXie UG (haftungsbeschränkt) – Dortmund",
+      "type": "Löschungsankündigung",
+      "state": "Nordrhein-Westfalen",
+      "amtsgericht": "Amtsgericht Dortmund",
+      "registernummer": "HRB 31732",
+      "registerart": "HRB",
+      "company_name": "XièXie UG (haftungsbeschränkt)",
+      "company_seat": "Dortmund",
+      "details": "29.11.2026 (Bekanntmachungsdatum)\n\nNordrhein-Westfalen Amtsgericht Dortmund HRB 31732\nLöschungsankündigung 29.11.2026 (Eintragungsdatum)\n\nXièXie UG (haftungsbeschränkt)\nGesellschaft mit beschränkter Haftung\nDortmund\n\nDas Registergericht beabsichtigt die Gesellschaft von Amts wegen nach § 394 FamFG zu löschen. Die Frist zur Erhebung eines Widerspruchs ist auf zwei Monate festgesetzt."
+    }
+  ]
+}
