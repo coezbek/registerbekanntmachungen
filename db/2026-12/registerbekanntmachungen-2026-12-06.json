@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-06",
+  "date_of_scrape": "2026-12-07T14:37:20.991Z",
+  "tool_version": "0.2.0",
+  "number_of_announcements": 4,
+  "announcements": [
+    {
+      "date": "2026-12-06",
+      "id": "186551",
+      "original_text": "Löschungsankündigung\nNordrhein-Westfalen Amtsgericht Köln HRB 58314\nKölnKlang GmbH – Köln",
+      "type": "Löschungsankündigung",
+      "state": "Nordrhein-Westfalen",
+      "amtsgericht": "Amtsgericht Köln",
+      "registernummer": "HRB 58314",
+      "registerart": "HRB",
+      "company_name": "KölnKlang GmbH",
+      "company_seat": "Köln",
+      "details": "06.12.2026 (Bekanntmachungsdatum)\n\nNordrhein-Westfalen Amtsgericht Köln HRB 58314\nLöschungsankündigung\n\nKölnKlang GmbH\nGesellschaft mit beschränkter Haftung\nKöln\n\nDas Registergericht beabsichtigt die Gesellschaft von Amts wegen nach § 394 FamFG zu löschen. Die Frist zur Erhebung eines Widerspruchs ist auf einen Monat festgesetzt."
+    },
+    {
+      "date": "2026-12-06",
+      "id": "186552",
+      "original_text": "Löschungsankündigung\nBrandenburg Amtsgericht Potsdam HRB 12335\nLändliche Projekt- und Beteiligungsgesellschaft mbH – Märkisch Luch",
+      "type": "Löschungsankündigung",
+      "state": "Brandenburg",
+      "amtsgericht": "Amtsgericht Potsdam",
+      "registernummer": "HRB 12335",
+      "registerart": "HRB",
+      "company_name": "Ländliche Projekt- und Beteiligungsgesellschaft mbH",
+      "company_seat": "Märkisch Luch",
+      "details": "06.12.2026 (Bekanntmachungsdatum)\n\nBrandenburg Amtsgericht Potsdam HRB 12335\nLöschungsankündigung\n\nLändliche Projekt- und Beteiligungsgesellschaft mbH\nGesellschaft mit beschränkter Haftung\nMärkisch Luch\n\nBei der nachstehenden Gesellschaft wird das Amtslöschungsverfahren gemäß § 394 FamFG eingeleitet.\nDie Widerspruchsfrist beträgt 8 Wochen."
+    },
+    {
+      "date": "2026-12-06",
+      "id": "186553",
+      "original_text": "Löschungsankündigung\nBrandenburg Amtsgericht Potsdam HRB 34425\nEMR Industrial GmbH – Friesack",
+      "type": "Löschungsankündigung",
+      "state": "Brandenburg",
+      "amtsgericht": "Amtsgericht Potsdam",
+      "registernummer": "HRB 34425",
+      "registerart": "HRB",
+      "company_name": "EMR Industrial GmbH",
+      "company_seat": "Friesack",
+      "details": "06.12.2026 (Bekanntmachungsdatum)\n\nBrandenburg Amtsgericht Potsdam HRB 34425\nLöschungsankündigung\n\nEMR Industrial GmbH\nGesellschaft mit beschränkter Haftung\nFriesack\n\nBei der nachstehenden Gesellschaft wird das Amtslöschungsverfahren gemäß § 394 FamFG eingeleitet.\nDie Widerspruchsfrist beträgt 8 Wochen."
+    },
+    {
+      "date": "2026-12-06",
+      "id": "186554",
+      "original_text": "Löschungsankündigung\nBrandenburg Amtsgericht Potsdam HRB 28255\nCity Report Agentur für Rating und Research GmbH – Teltow",
+      "type": "Löschungsankündigung",
+      "state": "Brandenburg",
+      "amtsgericht": "Amtsgericht Potsdam",
+      "registernummer": "HRB 28255",
+      "registerart": "HRB",
+      "company_name": "City Report Agentur für Rating und Research GmbH",
+      "company_seat": "Teltow",
+      "details": "06.12.2026 (Bekanntmachungsdatum)\n\nBrandenburg Amtsgericht Potsdam HRB 28255\nLöschungsankündigung\n\nCity Report Agentur für Rating und Research GmbH\nGesellschaft mit beschränkter Haftung\nTeltow\n\nBei der nachstehenden Gesellschaft wird das Amtslöschungsverfahren gemäß § 394 FamFG eingeleitet.\nDie Widerspruchsfrist beträgt 8 Wochen."
+    }
+  ]
+}
